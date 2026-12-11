@@ -13,7 +13,7 @@ I enjoy exploring datasets, identifying patterns, and solving real-world problem
 🚀 Continuously learning new tools and technologies to grow as a Data Analyst.
 ## 📂 Featured Projects
 
-### 🛒 Customer Shopping Behavior Analysis
+ 🛒 Customer Shopping Behavior Analysis
 Data analysis project focused on understanding customer purchasing patterns and generating business insights.
 **Technologies:** Python, Pandas, NumPy, SQL, Power BI
 🔗 [View Project](https://github.com/gudduyadav11/customer-shopping-behavior-analysis)
