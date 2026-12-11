@@ -1,29 +1,22 @@
 # 👋 Hi, I'm Guddu Kumar
 
-### 📊 Aspiring Data Analyst | B.Tech CSE Student
+Passionate about Data Analytics, Data Visualization, and transforming raw data into meaningful business insights. 
+I enjoy exploring datasets, identifying patterns, and solving real-world problems using technology.
 
-I'm an aspiring **Data Analyst** passionate about transforming raw data into meaningful insights and building data-driven solutions.
-
-## 🧑‍💻 About Me
-
-- 🎓 Currently pursuing B.Tech in Computer Science & Engineering.
-- 🎯 Building strong foundations in Data Analytics.
-- 📊 Interested in Data Analysis, Data Visualization, Business Intelligence, and Machine Learning.
-- 🐍 Learning Python, Pandas, NumPy, SQL, Excel, and Power BI.
-- 🧹 Interested in Data Cleaning, Data Preprocessing, and Exploratory Data Analysis.
-- 📈 Enjoy creating interactive dashboards and visualizations.
-- 🚀 My goal is to start my career as a Data Analyst and gradually grow toward AI/ML.
-
+🧑‍💻 About Me
+🎓 Pursuing B.Tech in Computer Science & Engineering.
+📊 Passionate about Data Analytics and Business Intelligence.
+🐍 Exploring Python, Pandas, NumPy, and SQL for data analysis.
+📈 Learning Power BI and Excel to create interactive dashboards.
+🧹 Practicing Data Cleaning, Data Transformation, and Exploratory Data Analysis (EDA).
+💡 Interested in extracting actionable insights from real-world datasets.
+🚀 Continuously learning new tools and technologies to grow as a Data Analyst.
 ## 📂 Featured Projects
 
 ### 🛒 Customer Shopping Behavior Analysis
-
 Data analysis project focused on understanding customer purchasing patterns and generating business insights.
-
 **Technologies:** Python, Pandas, NumPy, SQL, Power BI
-
 🔗 [View Project](https://github.com/gudduyadav11/customer-shopping-behavior-analysis)
-
 ### 🎮 Snake Game
 
 A simple interactive Snake Game developed using web technologies.
